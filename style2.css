@@ -1,0 +1,24 @@
+.parent{
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto ;
+    margin:1px auto;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+
+
+
+}
+
+.C7{
+    border: 2PX solid rgb(129, 32, 32);
+    box-shadow:5px 5px 15px 0px rgba(0, 0, 0, 0.20);
+    border-radius: 8px; ;
+    width:250px ;
+    height: 500px;
+    text-align: center;
+    border-radius:10px ;
+
+}
